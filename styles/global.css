@@ -1,0 +1,84 @@
+*,                          /* Seleciona todos os elementos */
+*::before,                  /* Seleciona pseudo-elemento before */
+*::after {                   /* Seleciona pseudo-elemento after */
+    box-sizing: border-box;  /* Inclui padding e border no cálculo do tamanho */
+}
+
+* {                          
+    margin: 0;               /* Remove margem padrão do navegador */
+    padding: 0;              /* Remove padding padrão do navegador */
+    font: inherit;           /* Herda a fonte do elemento pai */
+
+    -webkit-font-smoothing: antialiased; /* Suaviza fontes em navegadores WebKit */
+    -moz-osx-font-smoothing: grayscale;  /* Suaviza fontes no Firefox (macOS) */
+}
+
+:root {                                      /* Elemento raiz (variáveis globais) */
+    --bg-color: #09090b;                     /* Cor de fundo principal */
+    --sufarce-color: #18181b;                /* Cor de superfícies/cards */
+    --stroke-color-primary: #27272a;         /* Cor de bordas/divisórias */
+    --text-color-secondary: #a1a1aa;         /* Cor de texto secundário */
+    --brand-color: #f7b733;                  /* Cor principal da marca */
+    --brand-color-secondary: #fc4a1a;        /* Cor secundária da marca */
+
+    --ff-sans: 'Inter', system-ui, sans-serif; /* Fonte padrão do projeto */
+    --fw-base: 400;                          /* Peso regular da fonte */
+    --fw-md: 500;                            /* Peso médio da fonte */
+    --fw-bold: 800;                          /* Peso forte da fonte */
+
+    --fs-sm: 0.875rem;                       /* Fonte pequena */
+    --fs-base: 1rem;                         /* Fonte base */
+    --fs-lg: 1.25rem;                        /* Fonte grande */
+    --fs-xl: 1.5rem;                         /* Fonte extra grande */
+    --fs-2xl: 2.5rem;                        /* Fonte muito grande */
+    
+    --px-lg: 1.5rem;                       /* Padding horizontal grande */
+}
+
+html {
+    font-family: var(--ff-sans);             /* Define a fonte padrão */
+    font-weight: var(--fw-base);             /* Peso padrão do texto */
+    font-size: var(--fs-base);               /* Tamanho base da fonte */
+    line-height: 1.6;                        /* Espaçamento entre linhas */
+    color: var(--text-color-primary);        /* Cor padrão do texto */
+}
+
+body {
+    background-color: var(--bg-color);       /* Cor de fundo da página */
+}
+
+h1, h2, h3 {
+    line-height: 1.2;                        /* Linhas mais compactas nos títulos */
+    color: var(--text-color-primary);        /* Cor dos títulos */
+    font-weight: var(--fw-bold);             /* Títulos em negrito */
+    letter-spacing: -0.04em;                 /* Aproxima as letras */
+}
+
+h1 {
+    font-size: var(--fs-2xl);                /* Tamanho do h1 */
+}
+
+h2 {
+    font-size: var(--fs-xl);                 /* Tamanho do h2 */
+}
+
+h3 {
+    font-size: var(--fs-lg);                 /* Tamanho do h3 */
+}
+
+a {
+    text-decoration: none;                   /* Remove sublinhado dos links */
+    color: inherit;                          /* Link herda a cor do texto */
+}
+
+ul [role="list"] {
+    list-style: none;                        /* Remove marcador da lista */
+}
+
+@media (width >= 80em) {                     /* Telas grandes (≈ 1280px) */
+    :root {
+        --fs-lg: 2rem;                       /* Aumenta fonte grande */
+        --fs-xl: 3rem;                       /* Aumenta fonte extra grande */
+        --fs-2xl: 4rem;                      /* Aumenta fonte muito grande */
+    }
+}
